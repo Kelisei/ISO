@@ -9,6 +9,13 @@
 - `Practica_3/` a `Practica_6/`
 - `Ejercicios_de_parciales/`
 
+## Parciales
+
+- [Ejercicios de parciales](Ejercicios_de_parciales/)
+- [Parciales resueltos (PDF)](Ejercicios_de_parciales/PN/parciales_iso_resueltos.pdf)
+- [Parciales PN](Ejercicios_de_parciales/PN/)
+- [Scripts de redictado 2023](Ejercicios_de_parciales/redictado_2023_1.sh)
+
 ## Correlativas
 
 - `SI107` — Taller de Programación — [UNLP-INFORMATICA](https://github.com/Kelisei/UNLP-INFORMATICA-1erA-o-Algoritmos-y-resoluciones/blob/main/INDICE.md)
