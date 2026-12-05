@@ -16,5 +16,5 @@
 
 ## Es correlativa de
 
-- `SI304` — Redes y Comunicaciones — [3er · Redes](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Redes)
-- `SI301` — Programación Concurrente — [3er · Concurrente](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Concurrente)
+- `SI304` — Redes y Comunicaciones — [3er · Redes](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre2/Redes/INDICE.md)
+- `SI301` — Programación Concurrente — [3er · Concurrente](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre2/Concurrente/INDICE.md)
