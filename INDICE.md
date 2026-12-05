@@ -4,10 +4,12 @@
 
 [← Índice central](https://github.com/Kelisei/facultad#plan-2021) · [README del repo](README.md)
 
-## Contenido del repo
+## Prácticas
 
-- `Practica_3/` a `Practica_6/`
-- `Ejercicios_de_parciales/`
+- [Práctica 3](Practica_3/)
+- [Práctica 4](Practica_4/)
+- [Práctica 5](Practica_5/)
+- [Práctica 6](Practica_6/)
 
 ## Parciales
 
